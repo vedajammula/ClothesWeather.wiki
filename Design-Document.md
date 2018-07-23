@@ -29,11 +29,11 @@ Core Data to hold the data from the user
 
 
 ## Controllers
-- Need a tableview to add new clothes, view controller for the login page, view controller for refresh button 
+Need a tableview to add new clothes, view controller for the login page, view controller for refresh button 
 
 
 ## Other
-- Need weather API
+Need weather API
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
